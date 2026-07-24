@@ -41,4 +41,8 @@
 	{{- if isset .Site.Params "customjs" -}}
 		{{- range .Site.Params.customJS }}<script src="{{ $.Site.BaseURL }}{{ . }}"></script>{{- end }}
 	{{- end }}
+    <link rel="stylesheet" type="text/css" href="{{ .Site.BaseURL }}katex-0.18.1/katex.min.css" />
+    <script defer src="{{ .Site.BaseURL }}katex-0.18.1/katex.min.js"></script>
+    <script defer src="{{ .Site.BaseURL }}katex-0.18.1/contrib/auto-render.min.js"
+                  onload="renderMathInElement(document.body);"></script>
 </head>
